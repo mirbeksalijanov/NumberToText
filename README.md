@@ -6,10 +6,8 @@ A Java program that converts integers from **0 to 1 000 000** into their written
 123456  ->  сто двадцать три тысячи четыреста пятьдесят шесть
 ```
 
-## Links
+Presentation: https://docs.google.com/presentation/d/1C9jJmVp13AuJn9DHM6ndpiCJLPSJ_CydNUN_je7tqJI/edit?usp=sharing
 
-- **Presentation:** _paste the link to your slides here_
-- **Video demo:** _paste the link to your video here_
 
 ## Overview
 
