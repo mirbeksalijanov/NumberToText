@@ -129,6 +129,6 @@ Add your screenshots to the `screenshots/` folder and link them here:
 
 ```
 ![Console mode](screenshots/console.png)
-![File mode](screenshots/file_mode.png)
+
 ![All tests passed](screenshots/tests.png)
 ```
