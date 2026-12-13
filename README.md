@@ -121,12 +121,3 @@ On Windows, if Cyrillic letters look broken in the console, run `chcp 65001` fir
 
 Result: **12 / 12 tests pass.**
 
-## Screenshots
-
-Add your screenshots to the `screenshots/` folder and link them here:
-
-```
-![Console mode](screenshots/console.png)
-
-![All tests passed](screenshots/tests.png)
-```
