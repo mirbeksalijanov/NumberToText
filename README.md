@@ -75,7 +75,6 @@ NumberToText/
 ├── tests/
 │   ├── input/      12 input files
 │   └── output/     12 expected output files (same names)
-├── screenshots/
 └── README.md
 ```
 
